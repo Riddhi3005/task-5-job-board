@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Job Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Job Board</h1>
+  <input type="text" id="searchInput" placeholder="Search job..." />
+</header>
+
+<div class="container">
+
+  <!-- Job List -->
+  <div class="jobs" id="jobList"></div>
+
+  <!-- Job Details -->
+  <div class="details" id="jobDetails">
+    <h2>Select a job</h2>
+  </div>
+
+</div>
+
+<!-- Application Form -->
+<div class="form-section">
+  <h2>Apply for Job</h2>
+  <form id="applyForm">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="file" required>
+    <button type="submit">Submit Application</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
